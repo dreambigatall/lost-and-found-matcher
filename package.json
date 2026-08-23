@@ -1,0 +1,22 @@
+{
+  "name": "campus-lost-and-found-matcher",
+  "version": "1.0.0",
+  "description": "Full-stack Campus Lost & Found System with Explainable Weighted Matching",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:backend": "cd backend && npm test",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "test": "cd backend && npm test"
+  },
+  "keywords": [
+    "lost-and-found",
+    "express",
+    "nextjs",
+    "matching-algorithm",
+    "sqlite"
+  ],
+  "author": "Assessment Candidate",
+  "license": "ISC"
+}
